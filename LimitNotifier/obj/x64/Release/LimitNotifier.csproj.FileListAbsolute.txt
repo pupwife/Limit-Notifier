@@ -1,0 +1,10 @@
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\bin\x64\Release\LimitNotifier.json
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\bin\x64\Release\LimitNotifier.deps.json
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\bin\x64\Release\LimitNotifier.dll
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\obj\x64\Release\LimitNotifier.csproj.AssemblyReference.cache
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\obj\x64\Release\LimitNotifier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\obj\x64\Release\LimitNotifier.AssemblyInfoInputs.cache
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\obj\x64\Release\LimitNotifier.AssemblyInfo.cs
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\obj\x64\Release\LimitNotifier.csproj.CoreCompileInputs.cache
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\obj\x64\Release\LimitNotifier.sourcelink.json
+C:\Users\faulk\Downloads\DalamudPluginRepo\LimitNotifierPlugin\LimitNotifier\obj\x64\Release\LimitNotifier.dll
